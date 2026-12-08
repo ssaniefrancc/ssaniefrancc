@@ -16,7 +16,7 @@
 santiago = {
     "name":       "Santiago Franco",
     "location":   "Paraguay 🇵🇾",
-    "education":  "Computer Engineering (thesis in progress)",
+    "education":  "Computer Engineering",
     "focus":      ["Data Science", "Data Analysis", "ML"],
     "learning":   "Ruby 💎 (for fun)",
     "status":     "Turning data into decisions 📊"
