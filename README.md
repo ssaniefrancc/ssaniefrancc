@@ -18,7 +18,7 @@ santiago = {
     "location":   "Paraguay 🇵🇾",
     "education":  "Computer Engineering",
     "focus":      ["Data Science", "Data Analysis", "ML"],
-    "learning":   "Ruby 💎 (for fun)",
+    "learning":   "Rust ⚙️ (for fun)",
     "status":     "Turning data into decisions 📊"
 }
 ```
@@ -41,7 +41,7 @@ santiago = {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Ruby](https://img.shields.io/badge/Rust-CE412B?style=for-the-badge&logo=rust&logoColor=white)
 
 **Frameworks & Libraries**
 
